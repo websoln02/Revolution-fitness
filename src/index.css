@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Alignment:wght@800&family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:ital,wght@0,500;0,700;0,800;1,800&family=JetBrains+Mono:wght@400;500;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-neon-red: #ff1f1f;
+  --color-neon-red-glow: rgba(255, 31, 31, 0.45);
+  --color-neon-blue: #00d4ff;
+  --color-neon-blue-glow: rgba(0, 212, 255, 0.3);
+  --color-electric-blue: #00d4ff;
+  --color-electric-blue-glow: rgba(0, 212, 255, 0.45);
+  --color-luxury-black: #050505;
+  --color-luxury-charcoal: #0c0c0e;
+  --color-luxury-gray: #141418;
+}
+
+/* Bold Outline typography classes */
+.text-stroke-white {
+  -webkit-text-stroke: 1.5px #ffffff;
+  color: transparent;
+}
+
+.text-stroke-red {
+  -webkit-text-stroke: 1.5px #ff1f1f;
+  color: transparent;
+}
+
+.hero-text {
+  font-size: clamp(2.5rem, 8vw, 5.5rem);
+  line-height: 0.9;
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+}
+
+.label-caps {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  font-weight: 800;
+  opacity: 0.8;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Custom background mesh */
+.glow-mesh {
+  background-image: 
+    radial-gradient(at 10% 20%, rgba(255, 31, 31, 0.06) 0px, transparent 50%),
+    radial-gradient(at 90% 80%, rgba(0, 212, 255, 0.06) 0px, transparent 50%);
+}
+
+.glow-red {
+  box-shadow: 0 0 20px var(--color-neon-red-glow);
+}
+
+.glow-blue {
+  box-shadow: 0 0 20px var(--color-neon-blue-glow);
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+  background-color: #050505;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #141418;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ff1f1f;
+}
+
+/* Selection */
+::selection {
+  background-color: #ff1f1f;
+  color: #ffffff;
+}
+

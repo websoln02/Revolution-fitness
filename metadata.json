@@ -1,0 +1,6 @@
+{
+  "name": "Revolution Fitness",
+  "description": "Premium, high-energy gym website for Revolution Fitness in Vadodara, Gujarat. Experience elite training, modern equipment, and personal transformation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

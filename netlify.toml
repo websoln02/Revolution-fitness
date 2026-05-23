@@ -1,0 +1,11 @@
+# Netlify Configuration File
+# Specifies the build settings and fallback routing logic for single page applications.
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
